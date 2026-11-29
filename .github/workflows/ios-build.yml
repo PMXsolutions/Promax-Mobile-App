@@ -1,10 +1,7 @@
 name: iOS build
 
-# This push starts the TestFlight submission that was requested.
+# Manual only. A push to main must not submit to TestFlight.
 on:
-  push:
-    branches:
-      - main
   workflow_dispatch:
 
 permissions:
